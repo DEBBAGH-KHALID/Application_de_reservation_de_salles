@@ -1,0 +1,13 @@
+=== COMPTES DE TEST - Application de reservation de salles ===
+
+Admin (acces a la gestion des salles) :
+  Email        : admin@ensa.ma
+  Mot de passe : admin
+
+Utilisateurs :
+  Email        : khalid@ensa.ma
+  Mot de passe : 1234
+
+
+
+Avant de lancer l'application : demarrer MySQL, puis executer schema.sql.
